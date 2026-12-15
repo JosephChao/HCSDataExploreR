@@ -67,7 +67,10 @@ observeEvent(input$load_proj, {
       }
     }
     
-    sv <<- settings
+    # sv <<- settings #
+    for (nm in names(settings)) {
+      sv[[nm]] <- settings[[nm]]
+    }
     
   } else {
     sv <<- default_sv

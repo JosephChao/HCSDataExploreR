@@ -16,7 +16,7 @@ library(openxlsx)
 
 
 # Version
-version_number <- 1.029
+version_number <- 1.030
 # 0.93: add appended data to save project
 # 0.94: add plate size selector and clear uploaded data
 # 0.95: add x_axis_order and group_order. fix sp2
@@ -107,6 +107,7 @@ version_number <- 1.029
 # 1.028: 2026-10-29 Fix numeric_col_names_fn loading microplate format data
 # 1.029: 2026-10-30 Add Timepoint x Well manual upload
 #        Fix single microplate csv upload. Remove manual Column upload options
+# 1.030: 2026-12-14 Fix sv reactive values when loading a project
 
 # options(shiny.reactlog = TRUE)  # log visualizer (press Ctrl F3 after loading app)
 
